@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Óleo de Palma</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('fundo.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  color: var(--preto);
+  position: relative;
+}
+.nuvem {
+  background: white;
+  border-radius: 50px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  margin-bottom: 2rem;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.75); /* camada branca semitransparente */
+  z-index: -1;
+}
+    :root {
+      --cinza: #f1f1f1;
+      --branco: #ffffff;
+      --preto: #333333;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--cinza);
+      color: var(--preto);
+    }
+
+    header {
+      background-color: #00695c;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #004d40;
+      padding: 1rem;
+      gap: 2rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .content {
+      display: none;
+    }
+
+    .active {
+      display: block;
+    }
+
+    .livro-card {
+      background-color: var(--cinza);
+      padding: 1rem 2rem;
+      border-radius: 15px;
+      width: 100%;
+      max-width: 800px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .livro-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+
+    .linha {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 1rem;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .lado {
+      flex: 1;
+      background-color: var(--branco);
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Projeto Óleo de Palma</h1>
+    <p>Descubra produtos e receitas alternativas sem óleo de palma</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showPage('descobrir')">Como Descobrir</a>
+    <a href="#" onclick="showPage('alternativas')">Livro de Alternativas</a>
+  </nav>
+
+  <main>
+   <section id="descobrir" class="content active nuvem">
+      <h2>Como Descobrir se um Produto tem Óleo de Palma</h2>
+    <p>
+        Descobrir se um produto contém óleo de palma pode ser um pouco complicado, já que ele nem sempre aparece de forma explícita nos rótulos. 
+        <p>O primeiro passo e o mais importante é sempre ler a lista de ingredientes na embalagem do produto. Procure diretamente por "Óleo de Palma", "Gordura de Palma" ou, em alguns casos, "Azeite de Dendê", especialmente em produtos culinários.</p>
+        <p>O termo em inglês "Palm oil" ou o nome botânico "Elaeis guineensis (Palm) oil" também podem ser indicativos.</p>
+        
+        <p>O grande desafio, no entanto, é que o óleo de palma e seus diversos derivados podem ser listados sob outros nomes.</p>
+        <p>Fique atento a termos mais genéricos como "Óleo Vegetal" ou "Gordura Vegetal", pois muitas empresas utilizam essas denominações sem especificar a origem, e o óleo de palma é um dos mais comuns. </p>
+        <p> Além disso, procure por gorduras mais específicas como "Gordura CBE" (Cocoa Butter Equivalent), "Gordura CBS" (Cocoa Butter Substitute) ou "Gordura de palma fracionada". Muitos derivados químicos também são comuns: o Ácido Palmítico, assim como outros álcoois e ácidos graxos como o Álcool Cetílico, Álcool Estearílico, Álcool Oleílico, Octildodecanol, Palmitato de Ascorbila, e Estearato de Glicerol podem indicar a presença de componentes vindos do óleo de palma.</p>
+             Emulsificantes e aditivos como o Emulsificante E471 (Mono e Diglicerídeos de Ácidos Graxos de origem vegetal), Glicerol, Estearato e Oleato também são frequentemente derivados desse óleo.
+        
+        O óleo de palma é muito comum em produtos ultraprocessados devido à sua versatilidade, estabilidade e custo, então biscoitos, chocolates, margarinas, sorvetes, salgadinhos e muitos itens de panificação são fortes candidatos a contê-lo. Cosméticos e produtos de higiene como sabonetes, xampus, maquiagens e cremes também frequentemente utilizam seus derivados. Embora alguns produtos possam exibir selos de certificação de óleo de palma sustentável, isso indica a origem da produção, não a ausência do óleo. Se a dúvida persistir, uma pesquisa rápida online pelo nome do produto e a palavra "ingredientes" pode ajudar a encontrar mais informações. A melhor forma de ter certeza é sempre verificar a lista completa de ingredientes, procurando por todos esses nomes possíveis..</p>
+      <p>Pesquise o nome do produto em sites confiáveis ou use apps de escaneamento de ingredientes.</p>
+  
+      <p>Pesquise o nome do produto em sites confiáveis ou use apps de escaneamento de ingredientes.</p>
+
+      <h2>Exemplos de nomes no rótulo que indicam óleo de palma ou seus derivados:</h2>
+      <ul>
+        <li><strong>Óleo de palma</strong> – Nome direto</li>
+        <li><strong>Gordura vegetal</strong> – Pode ser palma</li>
+        <li><strong>Palma / Palm oil / Palm fat</strong> – Nome genérico</li>
+        <li><strong>Palmiste / Palm kernel oil</strong> – Semente do fruto da palma</li>
+        <li><strong>Estearato de sódio / Palmitato</strong> – Derivado da palma</li>
+        <li><strong>Lauril sulfato de sódio (SLS)</strong> – Derivado usado em shampoos e sabões</li>
+        <li><strong>Mono e diglicerídeos de ácidos graxos</strong> – Derivados de óleo de palma</li>
+        <li><strong>Glicerina (sem origem vegetal clara)</strong> – Pode vir de palma</li>
+        <li><strong>Sorbitan monostearato</strong> – Em emulsificantes, vem muitas vezes da palma</li>
+      </ul>
+
+      <h2>Produtos de higiene e limpeza</h2>
+      <ul>
+        <li><strong>Sabonetes:</strong> como sodium palmate, sodium palm kernelate</li>
+        <li><strong>Shampoos e cremes:</strong> como lauril sulfato de sódio ou cetearil álcool</li>
+        <li><strong>Hidratantes:</strong> como palmitato de isopropila ou cetil palmitato</li>
+      </ul>
+    </section>
+
+    <section id="alternativas" class="content">
+      <h2>Livro de Alternativas sem Óleo de Palma</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+
+        <div class="livro-card">
+          <h3>Biscoitos doces</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Passatempo, Bono, Negresco, Oreo, Club Social</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Belvita (Natura), Biscoitos Artesanais Veganos, Cookies Jasmine integrais</div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Margarina e Cremes vegetais</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Qualy, Doriana, Delícia, Becel, Claybom</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Manteiga Ghee, Cremes de castanhas artesanais, Óleo de coco sólido</div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Sorvetes</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Kibon, Nestlé, Sorvetes de supermercado genéricos</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Ben & Jerry’s, Sorvetes veganos artesanais</div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Shampoos e Sabonetes</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Seda, Dove, Palmolive, Lux, Rexona</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Matéria Prima, Sal da Terra, B.O.B., Lola Cosmetics (verifique rótulo)</div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Chocolate</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Bis, Kinder, Lacta, Garoto, Nestlé</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Chocolates bean-to-bar, Nugali, Amma, Dengo, Chocolife</div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Pães industrializados</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Panco, Wickbold, Pulmann</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Pães artesanais, integrais de padarias naturais, Pão Caseiro</div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Salgadinhos e Batatas Chips</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Elma Chips, Ruffles, Fandangos</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Roots to Go, Mãe Terra Snacks<br><em>Usam óleo de girassol</em></div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Maionese</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Hellmann's, Arisco</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Maionese caseira, Orgânica da Jasmine<br><em>Óleo de girassol</em></div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Hidratante Corporal</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Nivea, Dove</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Weleda, Granado, Sal da Terra<br><em>Óleo de girassol / amêndoas</em></div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Sabonete</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Palmolive, Lux, Dove</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Granado, Boni Natural, Sal da Terra<br><em>Óleo de coco / girassol</em></div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <h3>Shampoo e Condicionador</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Seda, Elseve, Pantene</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Boni Natural, Bioart, Weleda<br><em>Óleo de girassol / óleos essenciais</em></div>
+          </div>
+           </div>
+
+        <div class="livro-card">
+          <h3>Produtos de Limpeza</h3>
+          <div class="linha">
+            <div class="lado"><strong>Com óleo de palma:</strong><br>Veja, Minuano, Ypê (sabões)</div>
+            <div class="lado"><strong>Sem óleo de palma:</strong><br>Positiv.a, BioWash<br><em>Óleo de coco / glicerina vegetal</em></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
